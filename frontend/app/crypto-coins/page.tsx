@@ -1,5 +1,5 @@
-import CryptoCoins from "../pages/cryptocoins";
+import { CryptoCoinsList } from "../components/CryptoCoinsList";
 
 export default function CryptoCoinsPage() {
-  return <CryptoCoins />;
+  return <CryptoCoinsList />;
 }

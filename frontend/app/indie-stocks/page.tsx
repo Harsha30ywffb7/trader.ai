@@ -1,8 +1,5 @@
-import { IndieStocks } from "../pages/indiestocks";
+import { IndieStocksList } from "../components/IndieStocksList";
+
 export default function IndieStocksPage() {
-  return (
-    <div>
-      <IndieStocks />
-    </div>
-  );
+  return <IndieStocksList />;
 }
