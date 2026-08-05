@@ -14,11 +14,11 @@ type TradePageProps = {
 export default function TradePage({ symbol = "btc,usdt" }: TradePageProps) {
   const [orderBook, setOrderBook] = useState<TradeOrder[]>([]);
   const [trades, setTrades] = useState<any[]>([]);
-  const [type, setType] = useState<String>("order-book");
+  const [type, setType] = useState<string>("order-book");
 
   let orderBookDebeouncer: any = null;
 
-  let intervalsDepth = null;
+  let intervalsDepth: any = null;
 
   const fetchDepth = async () => {
     const response = await axios.get(
@@ -116,7 +116,7 @@ export default function TradePage({ symbol = "btc,usdt" }: TradePageProps) {
   );
 }
 
-export function OrderBookUi({ data }: { data: any[] }) {
+export function OrderBookUi({ data }: { data: any }) {
   console.log("orderbook ui", data);
   const askQuantity =
     data?.asks?.reduce(
